@@ -1,5 +1,5 @@
 # Safety-works-dashboard
-this website is written by React.js framework. The whole website can only be used for Final Year Project 2021 Submission (City university of Hong Kong).
+this website is written by React.js framework. The whole website can only be used for Final Year Project 2021 Submission.
 
 ## npm start
 this command can host the website internally.
